@@ -1,5 +1,7 @@
 # Replication code: Does ESG Protect Banks When It Matters Most?
 
+[![DOI](https://zenodo.org/badge/github/1502196633.svg)](https://doi.org/10.5281/zenodo.25389248)
+
 This repository holds the code for the paper
 
 > Bani Hani, M., Mujahed, M. M. A., Ba Awain, A. M., Al-Batayneh, R., and Mustafa, S. A. *Does ESG Protect Banks When It Matters Most? Explainable Machine Learning Evidence on Tail Risk.* Under review at *Humanities and Social Sciences Communications*.
@@ -63,6 +65,10 @@ Random elements use fixed seeds, so results are reproducible up to small differe
 | Table 12 (timing, selection, size, reverse causality) | Python, `robust2.py` part |
 | Tables 13 and 15 (equivalence tests, alternative ESG measures, matching, power) | Python, `robust3.py` part |
 | Table 16 (sample composition) | Python, `sample_tests.py` part |
+
+## How to cite the code
+
+Bani Hani, M., Mujahed, M. M. A., Ba Awain, A. M., Al-Batayneh, R., and Mustafa, S. A. (2026). *Replication code for "Does ESG Protect Banks When It Matters Most? Explainable Machine Learning Evidence on Tail Risk"* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25389249
 
 ## Licence
 
