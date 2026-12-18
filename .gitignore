@@ -1,0 +1,16 @@
+# Licensed data must never be committed (Compustat, CRSP, Refinitiv)
+*.sas7bdat
+*.sas7bcat
+*.csv
+*.dta
+*.xlsx
+*.xls
+*.pkl
+*.parquet
+*.json
+*.zip
+*.log
+results/
+figs/
+analysis/
+__pycache__/
